@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La compra</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="La compra"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="iconos/icono-180.png"><link rel="icon" href="iconos/icono-192.png">
+<link rel="stylesheet" href="estilo.css"></head>
+<body>
+<header><h1 id="titulo">¿Qué les hago hoy?</h1><button id="sos">Emergencia</button></header>
+<main id="vista"></main>
+<nav id="nav" aria-label="Secciones">
+<button data-v="ideas"><span aria-hidden="true">🍽️</span>Ideas</button>
+<button data-v="dias"><span aria-hidden="true">🗓️</span>Varios días</button>
+<button data-v="compra"><span aria-hidden="true">🛒</span>Compra<b id="n"></b></button>
+<button data-v="alergia"><span aria-hidden="true">🔎</span>¿Puede?</button></nav>
+<dialog id="hoja"></dialog><div id="aviso" role="status"></div>
+<script src="datos.js"></script><script src="recetas2.js"></script><script src="alergia.js"></script><script src="app.js"></script>
+</body></html>
